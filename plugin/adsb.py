@@ -312,7 +312,7 @@ class ADSBPlugin(BaseGPSPlugin, CallsignMappable):  # type: ignore
             "display_name": "ADSB Plugin",
             "description": "Get aircraft data from ADSB aggregators",
             "icon": "fas fa-plane",
-            "category": "custom",
+            "category": "osint",
             "min_poll_interval": 2,
             "max_api_rate": self.MAX_API_RATE,
             "hide_cot_type": True,
